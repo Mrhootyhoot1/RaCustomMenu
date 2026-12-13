@@ -1,4 +1,5 @@
 using System.Collections.Generic;
+using InventorySystem.Items;
 using LabApi.Features.Wrappers;
 using NetworkManagerUtils.Dummies;
 using RaCustomMenuLabApi.API;

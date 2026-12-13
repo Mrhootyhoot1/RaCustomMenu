@@ -13,6 +13,11 @@
 	<s:Boolean x:Key="/Default/AddReferences/RecentPaths/=D_003A_005CSteamLibrary_005Csteamapps_005Ccommon_005CSCP_0020Secret_0020Laboratory_0020Dedicated_0020Server_005CSCPSL_005FData_005CManaged_005CUnityEngine_002ECoreModule_002Edll/@EntryIndexedValue">True</s:Boolean>
 	<s:Boolean x:Key="/Default/AddReferences/RecentPaths/=D_003A_005CSteamLibrary_005Csteamapps_005Ccommon_005CSCP_0020Secret_0020Laboratory_0020Dedicated_0020Server_005CSCPSL_005FData_005CManaged_005CUnityEngine_002Edll/@EntryIndexedValue">True</s:Boolean>
 	<s:Boolean x:Key="/Default/AddReferences/RecentPaths/=D_003A_005CSteamLibrary_005Csteamapps_005Ccommon_005CSCP_0020Secret_0020Laboratory_0020Dedicated_0020Server_005CSCPSL_005FData_005CManaged_005CUnityEngine_002EPhysicsModule_002Edll/@EntryIndexedValue">True</s:Boolean>
+	<s:Boolean x:Key="/Default/AddReferences/RecentPaths/=G_003A_005CSteamLibrary_005Csteamapps_005Ccommon_005CSCP_0020Secret_0020Laboratory_0020Dedicated_0020Server_005CSCPSL_005FData_005CManaged_005CAssembly_002DCSharp_002Dpublicized_002Edll/@EntryIndexedValue">True</s:Boolean>
+	<s:Boolean x:Key="/Default/AddReferences/RecentPaths/=G_003A_005CSteamLibrary_005Csteamapps_005Ccommon_005CSCP_0020Secret_0020Laboratory_0020Dedicated_0020Server_005CSCPSL_005FData_005CManaged_005CAssembly_002DCSharp_002Edll/@EntryIndexedValue">True</s:Boolean>
+	<s:Boolean x:Key="/Default/AddReferences/RecentPaths/=G_003A_005CSteamLibrary_005Csteamapps_005Ccommon_005CSCP_0020Secret_0020Laboratory_0020Dedicated_0020Server_005CSCPSL_005FData_005CManaged_005CNorthwood_002ESCPSL_002Dpublicized_002Edll/@EntryIndexedValue">True</s:Boolean>
+	<s:Boolean x:Key="/Default/AddReferences/RecentPaths/=G_003A_005CSteamLibrary_005Csteamapps_005Ccommon_005CSCP_0020Secret_0020Laboratory_0020Dedicated_0020Server_005CSCPSL_005FData_005CManaged_005CNorthwood_002ESCPSL_002Edll/@EntryIndexedValue">True</s:Boolean>
+	<s:Boolean x:Key="/Default/AddReferences/RecentPaths/=G_003A_005CSteamLibrary_005Csteamapps_005Ccommon_005CSCP_0020Secret_0020Laboratory_0020Dedicated_0020Server_005CSCPSL_005FData_005CManaged_005Cpublicized_005Fassemblies_005CAssembly_002DCSharp_002Dpublicized_002Edll/@EntryIndexedValue">True</s:Boolean>
 	<s:Boolean x:Key="/Default/AddReferences/RecentPaths/=_002Fhome_002Fbankokwak_002FRiderProjects_002FRaCustomMenu_002Fpackages_002FExMod_002EExiled_002E9_002E6_002E0_002Dbeta8_002Flib_002Fnet48_002FAssembly_002DCSharp_002DPublicized_002Edll/@EntryIndexedValue">True</s:Boolean>
 	<s:Boolean x:Key="/Default/AddReferences/RecentPaths/=_002Fhome_002Fbankokwak_002Fsnap_002Fsteam_002Fcommon_002F_002Elocal_002Fshare_002FSteam_002Fsteamapps_002Fcommon_002FSCP_0020Secret_0020Laboratory_0020Dedicated_0020Server_002FSCPSL_005FData_002FManaged_002FAssembly_002DCSharp_002Edll/@EntryIndexedValue">True</s:Boolean>
 	<s:Boolean x:Key="/Default/AddReferences/RecentPaths/=_002Fhome_002Fbankokwak_002Fsnap_002Fsteam_002Fcommon_002F_002Elocal_002Fshare_002FSteam_002Fsteamapps_002Fcommon_002FSCP_0020Secret_0020Laboratory_0020Dedicated_0020Server_002FSCPSL_005FData_002FManaged_002FCommandSystem_002ECore_002Edll/@EntryIndexedValue">True</s:Boolean>
@@ -33,4 +38,7 @@
 	<s:String x:Key="/Default/CodeInspection/PencilsConfiguration/ActualSeverity/@EntryValue">ERROR</s:String>
 	<s:String x:Key="/Default/CodeInspection/PencilsConfiguration/FiltersState/=CodeStyle/@EntryIndexedValue">Off</s:String>
 	<s:String x:Key="/Default/CodeInspection/PencilsConfiguration/FiltersState/=NamingFilter/@EntryIndexedValue">Off</s:String>
-	<s:String x:Key="/Default/CodeInspection/PencilsConfiguration/FiltersState/=SpellingFilter/@EntryIndexedValue">Off</s:String></wpf:ResourceDictionary>
+	<s:String x:Key="/Default/CodeInspection/PencilsConfiguration/FiltersState/=SpellingFilter/@EntryIndexedValue">Off</s:String>
+	<s:String x:Key="/Default/Environment/AssemblyExplorer/XmlDocument/@EntryValue">&lt;AssemblyExplorer&gt;&#xD;
+  &lt;Assembly Path="G:\SteamLibrary\steamapps\common\SCP Secret Laboratory Dedicated Server\SCPSL_Data\Managed\Assembly-CSharp-publicized.dll" /&gt;&#xD;
+&lt;/AssemblyExplorer&gt;</s:String></wpf:ResourceDictionary>

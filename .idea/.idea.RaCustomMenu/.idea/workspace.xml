@@ -3,8 +3,32 @@
   <component name="AutoImportSettings">
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
+  <component name="CMakeProjectFlavorService">
+    <option name="flavorId" value="CMakePlainProjectFlavor" />
+  </component>
+  <component name="CMakeSettings">
+    <configurations />
+  </component>
   <component name="ChangeListManager">
-    <list default="true" id="61b09eff-371d-455d-af08-87e2fab70058" name="Changes" comment="" />
+    <list default="true" id="61b09eff-371d-455d-af08-87e2fab70058" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/.idea.RaCustomMenu/.idea/projectSettingsUpdater.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.RaCustomMenu/.idea/projectSettingsUpdater.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.idea.RaCustomMenu/.idea/shelf/Uncommitted_changes_before_Update_at_25_05_2025_20_09_[Changes]/shelved.patch" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.idea.RaCustomMenu/.idea/shelf/Uncommitted_changes_before_Update_at_25_05_2025_20_09__Changes_.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.idea.RaCustomMenu/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.RaCustomMenu/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/RaCustomMenu.sln.DotSettings.user" beforeDir="false" afterPath="$PROJECT_DIR$/RaCustomMenu.sln.DotSettings.user" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/RaCustomMenuExiled/App.config" beforeDir="false" afterPath="$PROJECT_DIR$/RaCustomMenuExiled/App.config" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/RaCustomMenuExiled/Config.cs" beforeDir="false" afterPath="$PROJECT_DIR$/RaCustomMenuExiled/Config.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/RaCustomMenuExiled/EventHandlers.cs" beforeDir="false" afterPath="$PROJECT_DIR$/RaCustomMenuExiled/EventHandlers.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/RaCustomMenuExiled/Example/ProviderLoadout.cs" beforeDir="false" afterPath="$PROJECT_DIR$/RaCustomMenuExiled/Example/ProviderLoadout.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/RaCustomMenuExiled/Example/ProviderRandomTest.cs" beforeDir="false" afterPath="$PROJECT_DIR$/RaCustomMenuExiled/Example/ProviderRandomTest.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/RaCustomMenuExiled/Plugin.cs" beforeDir="false" afterPath="$PROJECT_DIR$/RaCustomMenuExiled/Plugin.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/RaCustomMenuExiled/RaCustomMenuExiled.csproj" beforeDir="false" afterPath="$PROJECT_DIR$/RaCustomMenuExiled/RaCustomMenuExiled.csproj" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/RaCustomMenuExiled/packages.config" beforeDir="false" afterPath="$PROJECT_DIR$/RaCustomMenuExiled/packages.config" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/RaCustomMenuLabApi/App.config" beforeDir="false" afterPath="$PROJECT_DIR$/RaCustomMenuLabApi/App.config" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/RaCustomMenuLabApi/EventHandlers.cs" beforeDir="false" afterPath="$PROJECT_DIR$/RaCustomMenuLabApi/EventHandlers.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/RaCustomMenuLabApi/RaCustomMenuLabApi.csproj" beforeDir="false" afterPath="$PROJECT_DIR$/RaCustomMenuLabApi/RaCustomMenuLabApi.csproj" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/RaCustomMenuLabApi/packages.config" beforeDir="false" afterPath="$PROJECT_DIR$/RaCustomMenuLabApi/packages.config" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -26,28 +50,78 @@
 }</component>
   <component name="GithubPullRequestsUISettings">{
   &quot;selectedUrlAndAccountId&quot;: {
-    &quot;url&quot;: &quot;https://github.com/Bankokwak/RaCustomMenu&quot;,
-    &quot;accountId&quot;: &quot;b09fec6f-8ccb-4e02-abe0-1709e6b94c91&quot;
+    &quot;url&quot;: &quot;https://github.com/Bankokwak/RaCustomMenu.git&quot;,
+    &quot;accountId&quot;: &quot;a4b4c474-6c1e-4acc-ae9a-86fa611e51e5&quot;
   }
 }</component>
   <component name="HighlightingSettingsPerFile">
-    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/ILViewer/8db1ca0fe9a6484084cda320b139932c3c2600/01/a19c47da/0200031C.il" root0="FORCE_HIGHLIGHTING" />
-    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/1b549555f5464a2aaa40aa66acfb1ecd86400/fd/661adbd7/Plugin`1.cs" root0="FORCE_HIGHLIGHTING" />
-    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/68596d78b3e741db9cc9fcf446bf89b694a00/95/911a236b/Logger.cs" root0="FORCE_HIGHLIGHTING" />
-    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/8db1ca0fe9a6484084cda320b139932c3c2600/95/e954258d/DummyAction.cs" root0="FORCE_HIGHLIGHTING" />
-    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/ea906d315a6544b2b1f66836cce90ff83bb200/5e/42913180/IRootDummyActionProvider.cs" root0="SKIP_HIGHLIGHTING" />
-    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/ea906d315a6544b2b1f66836cce90ff83bb200/c8/d0906c2b/DummyAction.cs" root0="SKIP_HIGHLIGHTING" />
-    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/ea906d315a6544b2b1f66836cce90ff83bb200/fa/590b3d8e/DummyActionCollector.cs" root0="FORCE_HIGHLIGHTING" />
-    <setting file="mock://C:/Users/baban/RiderProjects/RaCustomMenu/RaCustomMenuExiled/Plugin.cs" root0="SKIP_HIGHLIGHTING" />
-    <setting file="mock://C:/Users/baban/RiderProjects/RaCustomMenu/RaCustomMenuExiled/Plugin.cs" root0="SKIP_HIGHLIGHTING" />
-    <setting file="mock://C:/Users/baban/RiderProjects/RaCustomMenu/RaCustomMenuLabApi/Plugin.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/6581733dea824e93a4d39b7e9255341cc9600/bf/6591a858/Dummy.cs" root0="SKIP_HIGHLIGHTING" />
   </component>
   <component name="MetaFilesCheckinStateConfiguration" checkMetaFiles="true" />
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0492268040733161" />
+      <entry key="MS500" value="1.9522580678892774" />
+      <entry key="S2" value="2.6612584460638016" />
+      <entry key="S5" value="2.8569107766051482" />
+      <entry key="S10" value="2.9295427430069827" />
+      <entry key="S30" value="4.0481134472089" />
+      <entry key="S60" value="8.39096179907136" />
+      <entry key="M2" value="15.659200338443926" />
+      <entry key="M5" value="24.54031166850107" />
+      <entry key="M10" value="28.83024242584287" />
+      <entry key="M15" value="30.52382219610323" />
+      <entry key="M30" value="32.68273056553974" />
+      <entry key="H1" value="34.31858928815487" />
+      <entry key="H2" value="35.46820484005967" />
+      <entry key="H4" value="36.175603961030646" />
+      <entry key="D1" value="36.85336223332413" />
+      <entry key="W1" value="36.978809363180076" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="7.0516456034091405E-84" />
+      <entry key="S2" value="1.6295684939638241E-21" />
+      <entry key="S5" value="4.84007398487097E-9" />
+      <entry key="S10" value="7.021439625730072E-5" />
+      <entry key="S30" value="0.05446722195807086" />
+      <entry key="S60" value="0.3655310112310589" />
+      <entry key="M2" value="1.0202935811669032" />
+      <entry key="M5" value="1.9370012533715584" />
+      <entry key="M10" value="2.4082318591122043" />
+      <entry key="M15" value="2.5906694843658524" />
+      <entry key="M30" value="2.787532428124708" />
+      <entry key="H1" value="2.891738164570137" />
+      <entry key="H2" value="2.9453520416581593" />
+      <entry key="H4" value="2.9725454849510267" />
+      <entry key="D1" value="2.9954060081819818" />
+      <entry key="W1" value="2.999343267344868" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.9244461443660746" />
+      <entry key="MS500" value="1.4662196150089672" />
+      <entry key="S2" value="2.1774392017286073" />
+      <entry key="S5" value="2.58562211351301" />
+      <entry key="S10" value="2.776983214887207" />
+      <entry key="S30" value="4.038386440915039" />
+      <entry key="S60" value="8.702600855779593" />
+      <entry key="M2" value="16.63209123109927" />
+      <entry key="M5" value="26.44744045687466" />
+      <entry key="M10" value="31.22073713355077" />
+      <entry key="M15" value="33.101797690449786" />
+      <entry key="M30" value="35.4630666620271" />
+      <entry key="H1" value="37.20623231340684" />
+      <entry key="H2" value="38.41129711716762" />
+      <entry key="H4" value="39.1469487570231" />
+      <entry key="D1" value="39.8485563142378" />
+      <entry key="W1" value="39.97812203621439" />
+    </decayedShown>
+  </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 0
 }</component>
   <component name="ProjectId" id="2wo9T0YsCJqNNhlv5x0QUgg05cV" />
-  <component name="ProjectLevelVcsManager" settingsEditedManually="true">
+  <component name="ProjectLevelVcsManager">
     <ConfirmationsSetting value="2" id="Add" />
   </component>
   <component name="ProjectViewState">
@@ -57,6 +131,13 @@
   <component name="PropertiesComponent">{
   &quot;keyToString&quot;: {
     &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.cidr.known.project.marker&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.readMode.enableVisualFormatting&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;cidr.known.project.marker&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
     &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
     &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
     &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
@@ -67,8 +148,9 @@
   }
 }</component>
   <component name="RunManager">
-    <configuration name="Attach to Unity Editor" type="UNITY_DEBUG_RUN_CONFIGURATION" factoryName="Unity Debug" show_console_on_std_err="false" show_console_on_std_out="false" port="50000" address="localhost">
+    <configuration name="Attach to Unity Editor" type="UNITY_DEBUG_RUN_CONFIGURATION" factoryName="Unity Debug" show_console_on_std_err="false" show_console_on_std_out="false" port="50000" address="localhost" useMixedMode="false">
       <option name="allowRunningInParallel" value="false" />
+      <option name="coreClr" value="false" />
       <option name="listenPortForConnections" value="false" />
       <option name="pid" />
       <option name="projectPathOnTarget" />
@@ -320,7 +402,6 @@
     <option name="hasUnityReference" value="true" />
   </component>
   <component name="VcsManagerConfiguration">
-    <option name="LOCAL_CHANGES_DETAILS_PREVIEW_SHOWN" value="false" />
     <option name="CLEAR_INITIAL_COMMIT_MESSAGE" value="true" />
     <MESSAGE value="First Commit" />
     <MESSAGE value="Fix problem and add unsafe code for LabApi (for Harmony patch)" />
@@ -344,5 +425,23 @@
     <MESSAGE value="i don't know what is that but i add it" />
     <MESSAGE value="CHange version file" />
     <option name="LAST_COMMIT_MESSAGE" value="CHange version file" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <breakpoint enabled="true" type="DotNet_Exception_Breakpoints">
+          <properties exception="System.OperationCanceledException" breakIfHandledByOtherCode="false" displayValue="System.OperationCanceledException" />
+          <option name="timeStamp" value="1" />
+        </breakpoint>
+        <breakpoint enabled="true" type="DotNet_Exception_Breakpoints">
+          <properties exception="System.Threading.Tasks.TaskCanceledException" breakIfHandledByOtherCode="false" displayValue="System.Threading.Tasks.TaskCanceledException" />
+          <option name="timeStamp" value="2" />
+        </breakpoint>
+        <breakpoint enabled="true" type="DotNet_Exception_Breakpoints">
+          <properties exception="System.Threading.ThreadAbortException" breakIfHandledByOtherCode="false" displayValue="System.Threading.ThreadAbortException" />
+          <option name="timeStamp" value="3" />
+        </breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
   </component>
 </project>

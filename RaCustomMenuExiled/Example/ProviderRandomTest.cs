@@ -5,7 +5,7 @@ using RaCustomMenuExiled.API;
 
 namespace RaCustomMenuExiled.Example;
 
-public class ProviderRandomTest: Provider
+public class ProviderRandomTest : Provider
 {
     private int num = 0;
 

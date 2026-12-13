@@ -7,20 +7,20 @@ using Log = Exiled.API.Features.Log;
 
 namespace RaCustomMenuExiled;
 
-public class EventHandlers
+public static class EventHandlers
 {
     public static void RegisterEvent()
     {
         Exiled.Events.Handlers.Player.Verified += Verified;
         Exiled.Events.Handlers.Player.Left += OnLeft;
     }
-    
+
     public static void UnRegisterEvent()
     {
         Exiled.Events.Handlers.Player.Verified -= Verified;
         Exiled.Events.Handlers.Player.Left -= OnLeft;
     }
-    
+
     static void Verified(VerifiedEventArgs ev)
     {
         Type targetType = typeof(DummyActionCollector);

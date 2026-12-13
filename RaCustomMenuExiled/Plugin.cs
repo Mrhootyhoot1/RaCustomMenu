@@ -22,18 +22,18 @@ public class Plugin : Plugin<Config>
         Instance = this;
         _harmony = new Harmony("fr.bankokwak.patchs");
         _harmony.PatchAll();
-        
+
         EventHandlers.RegisterEvent();
         if(Config.EnableExamble)
             Provider.RegisterAllProviders();
-        
+
         base.OnEnabled();
     }
 
     public override void OnDisabled()
     {
         EventHandlers.UnRegisterEvent();
-        
+
         _harmony.UnpatchAll();
         _harmony = null;
         Instance = null;
